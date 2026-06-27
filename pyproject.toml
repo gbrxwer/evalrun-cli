@@ -1,0 +1,13 @@
+[project]
+name = 'evalrun-cli'
+version = '0.1.0'
+description = 'Run prompt cases against a local stub and score exact matches.'
+authors = [{ name = 'Logan E.' }]
+requires-python = '>=3.11'
+dependencies = []
+
+[project.scripts]
+evalrun = 'evalrun:main'
+
+[tool.setuptools]
+py-modules = ['evalrun']
