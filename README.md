@@ -44,7 +44,8 @@ Use `--json` when another script needs the details.
 This is a learning tool, not a full eval platform. The local stub only
 returns canned text, so it does not test model behaviour. The INI parser
 uses Python's configparser, which treats `[DEFAULT]` specially and folds
-duplicate keys in one section.
+duplicate keys in one section. If you need trimming or case folding, add
+a new scorer in `SCORERS` instead of changing `exact`.
 
 ## Tests
 
